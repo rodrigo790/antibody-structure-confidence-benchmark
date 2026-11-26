@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original data."
+title: "Does nanobody ensemble spread track crystallographic H3 error?"
+authors:
+  - family-names: Ventura Cruz
+    given-names: Rodrigo Salvador
+license: MIT
+repository-code: "https://github.com/rodrigo790/antibody-structure-confidence-benchmark"

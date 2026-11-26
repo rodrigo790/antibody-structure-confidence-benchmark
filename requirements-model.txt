@@ -1,0 +1,7 @@
+-r requirements.txt
+anarcii==2.0.8
+ImmuneBuilder==1.2
+anarci==2026.2.13.2
+openmm==8.6.1
+pdbfixer==1.12.0
+torch==2.11.0
