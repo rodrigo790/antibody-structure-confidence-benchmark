@@ -20,6 +20,7 @@ python -m unittest discover -v
 python verify.py
 python -m pip install -r requirements-model.txt
 python analysis.py
+python coverage.py
 ```
 
 The checksum command verifies the committed release. Reruns can change benchmark timings, compressed file timestamps and rendered graphics.
@@ -33,3 +34,6 @@ The checksum command verifies the committed release. Reruns can change benchmark
 - [Original data or method](https://doi.org/10.1038/s42003-023-04927-7)
 
 The MIT license covers repository code. Original datasets, model weights and structural coordinates retain the terms of their providers. Only aggregate results are redistributed here.
+
+
+The [coverage table](results/family_coverage.csv) orders three sequence families by mean ensemble spread and reports the average H3 error among retained families.

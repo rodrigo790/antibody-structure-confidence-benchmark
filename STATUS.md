@@ -7,3 +7,6 @@ Five GFP- or lysozyme-binding VHH structures represented three sequence families
 Several structures are close relatives and all predate the checkpoint. Training overlap is possible. The points cannot establish prospective uncertainty calibration. Coordinate and weight files stay in the local cache.
 
 [Repository and current commit history](https://github.com/rodrigo790/antibody-structure-confidence-benchmark/commits/main) · [Continuous integration](https://github.com/rodrigo790/antibody-structure-confidence-benchmark/actions)
+
+
+The [coverage table](results/family_coverage.csv) orders three sequence families by mean ensemble spread and reports the average H3 error among retained families.

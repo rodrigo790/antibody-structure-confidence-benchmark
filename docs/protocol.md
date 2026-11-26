@@ -19,3 +19,6 @@ Several structures are close relatives and all predate the checkpoint. Training 
 ## Source
 
 [Study or method](https://doi.org/10.1038/s42003-023-04927-7)
+
+
+The [coverage table](../results/family_coverage.csv) orders three sequence families by mean ensemble spread and reports the average H3 error among retained families.
